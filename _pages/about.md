@@ -9,23 +9,23 @@ redirect_from:
 
 ---
 
-Hi, my name is Yuanmin Tang (Chinese: 唐源民), a Ph.D. Candidate (4<sup>th</sup> year student, 2021-2026) at the University of Chinese Academy of Sciences (UCAS), Beijing, China, advised by [Dr. Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). Currently, I am also an intern in the Data, Knowledge, Intelligence (DKI) team at Microsoft, previously part of Microsoft Research Asia, supervised by [Dr. Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/). I also closely collaborate with [Prof. Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) from the University of Adelaide and [Prof. Massimiliano Mancini](https://mancinimassimiliano.github.io/).
+Hi, I’m Yuanmin Tang (唐源民), a researcher at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Dr. Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). During my Ph.D., I worked with [Dr. Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/) as a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team.
 
-[//]: # (**<ins>🔥🔜: <font color=Blue>I am actively seeking opportunities as a Research Intern or Research Assistant, aiming toward future roles such as Postdoctoral Researcher upon graduation!</font></ins>**)
+I have also collaborated with [Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) and [Massimiliano Mancini](https://mancinimassimiliano.github.io/).
 
 ## 📖 Research
 
-My primary research interests are centered around advanced multimodal learning and explainable artificial intelligence, specifically focusing on:
+I study how multimodal systems understand intent, retrieve the right evidence, and maintain reliable memory over long interactions. My current interests include:
 
-* **<ins>⭐ Zero-Shot Composed Image Retrieval</ins>**
-* Multimodal Large Language Models
-* Cross-modal Sponsored Search
-* Explainable Machine Learning
-* Watermarking Techniques in Vision-Language Models
+* Training-free and zero-shot composed image retrieval
+* Personalized retrieval and memory for long-context egocentric video
+* Multimodal reasoning, tool use, and reliable agent memory updates
 
 **PS: If you're interested in collaboration or just want to chat, feel free to reach out via e-mail at [tangyuanmin@iie.ac.cn](mailto:tangyuanmin@iie.ac.cn), or via wechat at Peter20200618.**
 
 ## 🎉 News
+* 2026.12: Presenting **SkillCIR** at **NeurIPS 2026** in Sydney.
+* 2026: **EgoMemory** appeared in **Findings of ACL 2026**.
 * 2025.10: 🎉 Two paper accepted at **AAAI'26**, including one <font color=Red><strong>corresponding</strong></font> author!
 * 2025.06: 🎉 Two paper accepted at **CVPR'25**, including one <font color=Red><strong>Highlight</strong></font> presentation!
 * 2025.06: 🎉 One co-author paper accepted to **ACM MM 2024**! 
@@ -38,6 +38,22 @@ My primary research interests are centered around advanced multimodal learning a
 
 
 ## 📝 Selected Publications
+
+<dl>
+<dt><a href="https://openreview.net/forum?id=mabFRBx8a2"><strong>SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval</strong></a></dt>
+<dd><strong>Yuanmin Tang</strong>, Lin Li, Yang Du, Yuan Gao, Massimiliano Mancini, Jun Song, Gaopeng Gou, Gang Xiong, Meikang Qiu, Cheng Yu, Bo Zheng</dd>
+<dd>NeurIPS 2026</dd>
+</dl>
+
+---
+
+<dl>
+<dt><a href="https://aclanthology.org/2026.findings-acl.362/"><strong>EgoMemory: Memory-Augmented Personalized Retrieval for Long-Context Egocentric Video</strong></a></dt>
+<dd><strong>Yuanmin Tang</strong>, Jue Zhang, Xiaoting Qin, Jing Yu, Meikang Qiu, Gaopeng Gou, Gang Xiong, Qingwei Lin, Saravan Rajmohan, Dongmei Zhang, Qi Wu</dd>
+<dd>Findings of ACL 2026</dd>
+</dl>
+
+---
 
 <dl>
 <dt><img align="left" width="350" height="250" hspace="0" wspace="0" src="../images/OSrCIR.png" style="margin-right: 20px;"></dt>
