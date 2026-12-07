@@ -13,7 +13,7 @@ I’m Yuanmin Tang (唐源民), an **Associate Researcher (Special Appointment)*
 
 I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). I was a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team, working with [Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/).
 
-I co-authored [SkillCIR](https://openreview.net/forum?id=mabFRBx8a2) (NeurIPS 2026) with [Massimiliano Mancini](https://mancinimassimiliano.github.io/) and colleagues. I have also collaborated with [Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) on multimodal retrieval.
+I co-authored [SkillCIR](https://openreview.net/forum?id=mabFRBx8a2) (NeurIPS 2026) with [Massimiliano Mancini](https://mancinimassimiliano.github.io/) and colleagues. I have also collaborated with [Qi Wu](https://adelaide.edu.au/people/qi.wu01) on multimodal retrieval.
 
 [Email](mailto:tangyuanmin@iie.ac.cn) · [Google Scholar](https://scholar.google.com/citations?user=gPohD_kAAAAJ) · [GitHub](https://github.com/Pter61)
 
