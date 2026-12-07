@@ -9,25 +9,24 @@ redirect_from:
 
 ---
 
-Hi, I’m Yuanmin Tang (唐源民), an Associate Researcher (Special Appointment) at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Dr. Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). During my Ph.D., I worked with [Dr. Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/) as a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team.
+I’m Yuanmin Tang (唐源民), an **Associate Researcher (Special Appointment)** at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I work on two related questions: how to retrieve an image from a reference image and a requested change, and how to retrieve the right moment from a long egocentric video.
 
-I collaborate with [Massimiliano Mancini](https://mancinimassimiliano.github.io/) on training-free composed image retrieval. Our recent work includes [SkillCIR](https://openreview.net/forum?id=mabFRBx8a2) (NeurIPS 2026). I have also collaborated with [Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) on multimodal retrieval.
+I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). I was a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team, working with [Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/).
+
+I co-authored [SkillCIR](https://openreview.net/forum?id=mabFRBx8a2) (NeurIPS 2026) with [Massimiliano Mancini](https://mancinimassimiliano.github.io/) and colleagues. I have also collaborated with [Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) on multimodal retrieval.
+
+[Email](mailto:tangyuanmin@iie.ac.cn) · [Google Scholar](https://scholar.google.com/citations?user=gPohD_kAAAAJ) · [GitHub](https://github.com/Pter61)
 
 ## 📖 Research
 
-I study how multimodal systems understand intent, retrieve the right evidence, and maintain reliable memory over long interactions. My current interests include:
-
-* Training-free and zero-shot composed image retrieval
-* Personalized retrieval and memory for long-context egocentric video
-* Multimodal reasoning, tool use, and reliable agent memory updates
-
-**PS: If you're interested in collaboration or just want to chat, feel free to reach out via e-mail at [tangyuanmin@iie.ac.cn](mailto:tangyuanmin@iie.ac.cn), or via wechat at Peter20200618.**
+* **Composed image retrieval:** training-free and zero-shot methods that follow the requested change while preserving what should stay the same.
+* **Long-video memory:** personalized retrieval from egocentric video and reliable updates when new visual evidence arrives.
 
 ## 🎉 News
-* 2026.12: Presenting **SkillCIR** at **NeurIPS 2026** in Sydney.
+* 2026.12: [SkillCIR at NeurIPS 2026](https://nips.cc/Conferences/2026/Schedule?showParentSession=137645#:~:text=SkillCIR%3A%20Intent%2DGuided), Sydney Poster Session 1, board S3710.
 * 2026: **EgoMemory** appeared in **Findings of ACL 2026**.
-* 2025.10: 🎉 Two paper accepted at **AAAI'26**, including one <font color=Red><strong>corresponding</strong></font> author!
-* 2025.06: 🎉 Two paper accepted at **CVPR'25**, including one <font color=Red><strong>Highlight</strong></font> presentation!
+* 2025.10: Two papers accepted at **AAAI 2026**, one as a corresponding author.
+* 2025.06: Two papers accepted at **CVPR 2025**, including one Highlight.
 * 2025.06: 🎉 One co-author paper accepted to **ACM MM 2024**! 
 * 2024.12: 🏆 Awarded Top Reviewer at **NeurIPS 2024**!
 * 2024.10: 🎉 Started internship at Microsoft DKI (supervisor Dr. Jue Zhang). 
