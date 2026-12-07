@@ -1,0 +1,185 @@
+[
+  {
+    "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+    "url": "https://openreview.net/forum?id=mabFRBx8a2",
+    "authors": [
+      "Yuanmin Tang",
+      "Lin Li",
+      "Yang Du",
+      "Yuan Gao",
+      "Massimiliano Mancini",
+      "Jun Song",
+      "Gaopeng Gou",
+      "Gang Xiong",
+      "Meikang Qiu",
+      "Cheng Yu",
+      "Bo Zheng"
+    ],
+    "venue": "NeurIPS",
+    "year": 2026,
+    "distinction": "",
+    "selected": true,
+    "code": "https://github.com/Pter61/skillcir"
+  },
+  {
+    "title": "EgoMemory: Memory-Augmented Personalized Retrieval for Long-Context Egocentric Video",
+    "url": "https://aclanthology.org/2026.findings-acl.362/",
+    "authors": [
+      "Yuanmin Tang",
+      "Jue Zhang",
+      "Xiaoting Qin",
+      "Jing Yu",
+      "Meikang Qiu",
+      "Gaopeng Gou",
+      "Gang Xiong",
+      "Qingwei Lin",
+      "Saravan Rajmohan",
+      "Dongmei Zhang",
+      "Qi Wu"
+    ],
+    "venue": "Findings of ACL",
+    "year": 2026,
+    "distinction": "",
+    "selected": true
+  },
+  {
+    "title": "Manipulation Intention Understanding for Zero-Shot Composed Image Retrieval",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37907",
+    "authors": [
+      "Yuanmin Tang",
+      "Jing Yu",
+      "Keke Gai",
+      "Gang Xiong",
+      "Gaopeng Gou",
+      "Meikang Qiu",
+      "Qi Wu"
+    ],
+    "venue": "AAAI",
+    "year": 2026,
+    "distinction": "",
+    "selected": true,
+    "code": "https://github.com/Pter61/De-MINDS"
+  },
+  {
+    "title": "Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40650",
+    "authors": [
+      "Qihao Wang",
+      "Yue Hu",
+      "Mingzhe Lu",
+      "Jiayue Wu",
+      "Yanbing Liu",
+      "Yuanmin Tang"
+    ],
+    "venue": "AAAI",
+    "year": 2026,
+    "distinction": "Co-corresponding author",
+    "selected": true
+  },
+  {
+    "title": "Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tang_Reason-before-Retrieve_One-Stage_Reflective_Chain-of-Thoughts_for_Training-Free_Zero-Shot_Composed_Image_Retrieval_CVPR_2025_paper.html",
+    "authors": [
+      "Yuanmin Tang",
+      "Jue Zhang",
+      "Xiaoting Qin",
+      "Jing Yu",
+      "Gaopeng Gou",
+      "Gang Xiong",
+      "Qingwei Lin",
+      "Saravan Rajmohan",
+      "Dongmei Zhang",
+      "Qi Wu"
+    ],
+    "venue": "CVPR",
+    "year": 2025,
+    "distinction": "Highlight",
+    "selected": true,
+    "code": "https://github.com/Pter61/osrcir"
+  },
+  {
+    "title": "Missing Target-Relevant Information Prediction with World Model for Accurate Zero-Shot Composed Image Retrieval",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tang_Missing_Target-Relevant_Information_Prediction_with_World_Model_for_Accurate_Zero-Shot_CVPR_2025_paper.html",
+    "authors": [
+      "Yuanmin Tang",
+      "Jing Yu",
+      "Keke Gai",
+      "Jiamin Zhuang",
+      "Gang Xiong",
+      "Gaopeng Gou",
+      "Qi Wu"
+    ],
+    "venue": "CVPR",
+    "year": 2025,
+    "distinction": "",
+    "selected": true
+  },
+  {
+    "title": "Context-I2W: Mapping Images to Context-Dependent Words for Accurate Zero-Shot Composed Image Retrieval",
+    "url": "https://doi.org/10.1609/aaai.v38i6.28324",
+    "authors": [
+      "Yuanmin Tang",
+      "Jing Yu",
+      "Keke Gai",
+      "Jiamin Zhuang",
+      "Gang Xiong",
+      "Yue Hu",
+      "Qi Wu"
+    ],
+    "venue": "AAAI",
+    "year": 2024,
+    "distinction": "Oral",
+    "selected": true,
+    "code": "https://github.com/Pter61/context-i2w"
+  },
+  {
+    "title": "Visual-Semantic Decomposition and Partial Alignment for Document-based Zero-Shot Learning",
+    "url": "https://doi.org/10.1145/3664647.3680829",
+    "authors": [
+      "Xiangyan Qu",
+      "Jing Yu",
+      "Keke Gai",
+      "Jiamin Zhuang",
+      "Yuanmin Tang",
+      "Gang Xiong",
+      "Gaopeng Gou",
+      "Qi Wu"
+    ],
+    "venue": "ACM Multimedia",
+    "year": 2024,
+    "distinction": "",
+    "selected": false
+  },
+  {
+    "title": "Dynamic Aggregation for Heterogeneous Quantization in Federated Learning",
+    "url": "https://doi.org/10.1109/TWC.2021.3076613",
+    "authors": [
+      "Shengbo Chen",
+      "Cong Shen",
+      "Lanxue Zhang",
+      "Yuanmin Tang"
+    ],
+    "venue": "IEEE Transactions on Wireless Communications",
+    "year": 2021,
+    "distinction": "",
+    "selected": false
+  },
+  {
+    "title": "Indoor Temperature Monitoring Using Wireless Sensor Networks: A SMAC Application in Smart Cities",
+    "url": "https://doi.org/10.1016/j.scs.2020.102333",
+    "authors": [
+      "Shengbo Chen",
+      "Lanxue Zhang",
+      "Yuanmin Tang",
+      "Cong Shen",
+      "Roshan Kumar",
+      "Keping Yu",
+      "Usman Tariq",
+      "Ali Kashif Bashir"
+    ],
+    "venue": "Sustainable Cities and Society",
+    "year": 2020,
+    "distinction": "",
+    "selected": false
+  }
+]

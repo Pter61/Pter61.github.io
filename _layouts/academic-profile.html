@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/profile/media/yuanmin.webp' | absolute_url }}">
+  <meta name="theme-color" content="#f8f7f2">
+  <link rel="icon" href="/assets/profile/mark.png" type="image/png">
+  <link rel="preload" href="/assets/profile/fonts/baskervville-latin.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/profile/profile.css">
+  {% if page.url == '/cv/' %}<link rel="stylesheet" href="/assets/profile/cv.css">{% endif %}
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="/" aria-label="Yuanmin Tang, home"><span class="monogram" aria-hidden="true">yt</span><span class="brand-name">Yuanmin Tang</span></a>
+      <nav aria-label="Main navigation">
+        <a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/#background">Background</a>
+        <a class="nav-cv" href="/cv/" {% if page.url == '/cv/' %}aria-current="page"{% endif %}>CV <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="footer-name" href="/">Yuanmin Tang <span lang="zh-Hans">唐源民</span></a><a class="footer-email" href="mailto:tangyuanmin@iie.ac.cn">tangyuanmin@iie.ac.cn</a></div>
+      <nav aria-label="Academic profiles"><a href="https://scholar.google.com/citations?user=gPohD_kAAAAJ">Google Scholar</a><a href="https://github.com/Pter61">GitHub</a><a href="https://orcid.org/0000-0003-2849-1852">ORCID</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
