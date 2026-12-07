@@ -9,7 +9,7 @@ redirect_from:
 
 ---
 
-Hi, I’m Yuanmin Tang (唐源民), a researcher at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Dr. Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). During my Ph.D., I worked with [Dr. Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/) as a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team.
+Hi, I’m Yuanmin Tang (唐源民), an Associate Researcher (Special Appointment) at the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS). I received my Ph.D. from the University of Chinese Academy of Sciences (UCAS) in 2026, advised by [Dr. Jing Yu](https://scholar.google.com.hk/citations?hl=zh-CN&user=P75F9-QAAAAJ). During my Ph.D., I worked with [Dr. Jue Zhang](https://www.microsoft.com/en-us/research/people/juezhang/) as a research intern on Microsoft’s Data, Knowledge, and Intelligence (DKI) team.
 
 I collaborate with [Massimiliano Mancini](https://mancinimassimiliano.github.io/) on training-free composed image retrieval. Our recent work includes [SkillCIR](https://openreview.net/forum?id=mabFRBx8a2) (NeurIPS 2026). I have also collaborated with [Qi Wu](https://www.adelaide.edu.au/directory/qi.wu) on multimodal retrieval.
 
