@@ -19,7 +19,10 @@
     "year": 2026,
     "distinction": "",
     "selected": true,
-    "code": "https://github.com/Pter61/skillcir"
+    "code": "https://github.com/Pter61/skillcir",
+    "id": "skillcir",
+    "image": "/images/papers/skillcir.webp",
+    "image_alt": "SkillCIR compares two ways to retrieve the edited stingray scene."
   },
   {
     "title": "EgoMemory: Memory-Augmented Personalized Retrieval for Long-Context Egocentric Video",
@@ -40,7 +43,10 @@
     "venue": "Findings of ACL",
     "year": 2026,
     "distinction": "",
-    "selected": true
+    "selected": true,
+    "id": "egomemory",
+    "image": "/images/papers/egomemory.webp",
+    "image_alt": "EgoMemory uses visual history to retrieve a moment from first-person video."
   },
   {
     "title": "Manipulation Intention Understanding for Zero-Shot Composed Image Retrieval",
@@ -58,7 +64,10 @@
     "year": 2026,
     "distinction": "",
     "selected": true,
-    "code": "https://github.com/Pter61/De-MINDS"
+    "code": "https://github.com/Pter61/De-MINDS",
+    "id": "de-minds",
+    "image": "/images/papers/de-minds.webp",
+    "image_alt": "Composed retrieval with and without explicit modeling of the requested edit."
   },
   {
     "title": "Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents",
@@ -74,7 +83,10 @@
     "venue": "AAAI",
     "year": 2026,
     "distinction": "Co-corresponding author",
-    "selected": true
+    "selected": true,
+    "id": "beyond-accuracy",
+    "image": "/images/papers/beyond-accuracy.webp",
+    "image_alt": "A tool interaction graph maps a multi-turn task to tool-selection and parameter choices."
   },
   {
     "title": "Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval",
@@ -95,7 +107,10 @@
     "year": 2025,
     "distinction": "Highlight",
     "selected": true,
-    "code": "https://github.com/Pter61/osrcir"
+    "code": "https://github.com/Pter61/osrcir",
+    "id": "osrcir",
+    "image": "/images/OSrCIR.png",
+    "image_alt": "Overview of the OSrCIR reflective retrieval method."
   },
   {
     "title": "Missing Target-Relevant Information Prediction with World Model for Accurate Zero-Shot Composed Image Retrieval",
@@ -112,7 +127,10 @@
     "venue": "CVPR",
     "year": 2025,
     "distinction": "",
-    "selected": true
+    "selected": true,
+    "id": "predicir",
+    "image": "/images/PrediCIR2.png",
+    "image_alt": "PrediCIR predicts missing target information from the reference and caption."
   },
   {
     "title": "Context-I2W: Mapping Images to Context-Dependent Words for Accurate Zero-Shot Composed Image Retrieval",
@@ -130,7 +148,10 @@
     "year": 2024,
     "distinction": "Oral",
     "selected": true,
-    "code": "https://github.com/Pter61/context-i2w"
+    "code": "https://github.com/Pter61/context-i2w",
+    "id": "context-i2w",
+    "image": "/images/ContextI2W2.png",
+    "image_alt": "Context-I2W maps a reference image to context-dependent words."
   },
   {
     "title": "Visual-Semantic Decomposition and Partial Alignment for Document-based Zero-Shot Learning",

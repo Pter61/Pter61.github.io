@@ -1,118 +1,84 @@
 ---
-layout: academic-profile
-title: "Curriculum Vitae | Yuanmin Tang"
-description: "Academic appointments, education, research experience, publications, teaching and service of Yuanmin Tang."
+layout: single
+title: "Curriculum vitae"
+excerpt: "Yuanmin Tang’s academic appointments, education, publications, and service."
 permalink: /cv/
+author_profile: true
 redirect_from:
   - /resume
   - /cv-json/
   - /resume-json
 ---
-<article class="cv-sheet wrap" aria-labelledby="cv-name">
-  <header class="cv-heading">
-    <div>
-      <p class="cv-label">Curriculum vitae</p>
-      <h1 id="cv-name">Yuanmin Tang <span lang="zh">唐源民</span></h1>
-      <p class="cv-affiliation">Institute of Information Engineering, Chinese Academy of Sciences</p>
-      <p class="cv-contacts"><a href="mailto:tangyuanmin@iie.ac.cn">tangyuanmin@iie.ac.cn</a> <a href="https://scholar.google.com/citations?user=gPohD_kAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0003-2849-1852">ORCID</a></p>
-    </div>
-    <button class="cv-print" type="button" onclick="window.print()">Print CV</button>
-  </header>
+<style>
+  .cv-print-identity { display: none; }
+  @media print {
+    @page { margin: 15mm; }
+    .masthead, .sidebar, .page__footer, .page__meta, .cv-print-control { display: none !important; }
+    .cv-print-identity { display: block; }
+    #main, #main .page, .page__inner-wrap { float: none; width: 100%; max-width: none; margin: 0; padding: 0; }
+    #main .page__content { font-size: 10pt; }
+    .page__content h2 { margin: 1em 0 .35em; break-after: avoid; }
+    .page__content li { break-inside: avoid; }
+    .page__content a[href]::after { content: none !important; }
+  }
+</style>
 
-  <section class="cv-section" aria-labelledby="cv-appointment">
-    <h2 id="cv-appointment">Appointment</h2>
-    <div class="cv-rows">
-      <div class="cv-entry">
-        <div><h3>Associate Professor (Special Appointment)</h3><p>Institute of Information Engineering, Chinese Academy of Sciences</p></div>
-        <p class="cv-date">Sep 2026 – present</p>
-      </div>
-    </div>
-  </section>
+<p class="cv-print-identity"><strong>Yuanmin Tang (唐源民)</strong><br>
+Institute of Information Engineering, Chinese Academy of Sciences<br>
+<a href="mailto:tangyuanmin@iie.ac.cn">tangyuanmin@iie.ac.cn</a></p>
+<p class="cv-print-control"><button type="button" class="btn btn--inverse" onclick="window.print()">Print CV</button></p>
 
-  <section class="cv-section" aria-labelledby="cv-education">
-    <h2 id="cv-education">Education</h2>
-    <div class="cv-rows">
-      <div class="cv-entry">
-        <div><h3>Ph.D. in Cyberspace Security</h3><p>University of Chinese Academy of Sciences · Institute of Information Engineering, CAS</p><p>Advised by Jing Yu</p></div>
-        <p class="cv-date">2021 – 2026</p>
-      </div>
-      <div class="cv-entry">
-        <div><h3>Bachelor’s degree in Computer Science and Technology</h3><p>Henan University</p><p>Advised by Yane Hou</p></div>
-        <p class="cv-date">2017 – 2021</p>
-      </div>
-    </div>
-  </section>
+<h2 id="cv-appointment">Academic appointment</h2>
+<p><strong>Associate Professor (Special Appointment)</strong>, Institute of Information Engineering, Chinese Academy of Sciences. September 2026–present.</p>
 
-  <section class="cv-section" aria-labelledby="cv-experience">
-    <h2 id="cv-experience">Research experience</h2>
-    <div class="cv-rows">
-      <div class="cv-entry">
-        <div><h3>Tencent Hunyuan</h3><p>Research Intern, Qingyun Talent Program</p><p>Omnimodal modeling and long-context understanding.</p></div>
-        <p class="cv-date">Apr – Sep 2026</p>
-      </div>
-      <div class="cv-entry">
-        <div><h3>Taotian Future Life Lab</h3><p>Research Intern</p><p>Multimodal retrieval for e-commerce, intent-guided agents, and reinforcement learning with reward models.</p></div>
-        <p class="cv-date">Aug 2025 – Apr 2026</p>
-      </div>
-      <div class="cv-entry">
-        <div><h3>Microsoft</h3><p>Research Intern, Data, Knowledge, and Intelligence Group</p><p>Multimodal learning and composed image retrieval.</p></div>
-        <p class="cv-date">Aug 2024 – Aug 2025</p>
-      </div>
-    </div>
-  </section>
+<h2 id="cv-education">Education</h2>
+<ul>
+  <li><strong>Ph.D. in Cyberspace Security</strong>, University of Chinese Academy of Sciences, 2021–2026. Advised by Jing Yu at the Institute of Information Engineering.</li>
+  <li><strong>Bachelor’s degree in Computer Science and Technology</strong>, Henan University, 2017–2021. Advised by Yane Hou.</li>
+</ul>
 
-  <section class="cv-section" aria-labelledby="cv-publications">
-    <h2 id="cv-publications">Selected publications</h2>
-    <ol class="cv-papers">
-      {% for work in site.data.works %}
-      <li>
-        <a href="{{ work.url | escape }}">{{ work.title | escape }}</a>
-        <p>{% for author in work.authors %}{% if author == "Yuanmin Tang" %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-        <p class="cv-venue">{{ work.venue | escape }} {{ work.year }}{% if work.distinction and work.distinction != "" %} · {{ work.distinction | escape }}{% endif %}</p>
-      </li>
-      {% endfor %}
-    </ol>
-  </section>
+<h2 id="cv-experience">Research experience</h2>
+<ul>
+  <li><strong>Tencent Hunyuan</strong>, Research Intern, Qingyun Talent Program, April–September 2026. Omnimodal modeling and long-context understanding.</li>
+  <li><strong>Taotian Future Life Lab</strong>, Research Intern, August 2025–April 2026. Multimodal retrieval for e-commerce, intent-guided agents, and reinforcement learning with reward models.</li>
+  <li><strong>Microsoft, Data, Knowledge, and Intelligence Group</strong>, Research Intern, August 2024–August 2025. Multimodal learning and composed image retrieval.</li>
+</ul>
 
-  <section class="cv-section" aria-labelledby="cv-honors">
-    <h2 id="cv-honors">Selected honors</h2>
-    <dl class="cv-facts">
-      <div><dt>2026</dt><dd>ICML Gold Reviewer Award</dd></div>
-      <div><dt>2025</dt><dd>President’s Award, Chinese Academy of Sciences</dd></div>
-      <div><dt>2025</dt><dd>National Scholarship for Doctoral Students</dd></div>
-      <div><dt>2024</dt><dd>NeurIPS Top Reviewer Award</dd></div>
-      <div><dt>2021–22</dt><dd>Outstanding Student, University of Chinese Academy of Sciences</dd></div>
-    </dl>
-  </section>
+<h2 id="cv-publications">Selected publications</h2>
+<ol>
+  {% for work in site.data.works %}
+  <li>
+    <a href="{{ work.url | escape }}"><strong>{{ work.title | escape }}</strong></a><br>
+    {% for author in work.authors %}{% if author == "Yuanmin Tang" %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.<br>
+    <em>{{ work.venue | escape }}</em>, {{ work.year }}{% if work.distinction and work.distinction != "" %} · {{ work.distinction | escape }}{% endif %}.
+  </li>
+  {% endfor %}
+</ol>
 
-  <section class="cv-section" aria-labelledby="cv-service">
-    <h2 id="cv-service">Academic service</h2>
-    <div class="cv-rows">
-      <div><h3>Conference reviewing</h3>
-        <dl class="cv-facts cv-facts-inner">
-          <div><dt>2026</dt><dd>CVPR, ICML, ECCV, ACM Multimedia, NeurIPS</dd></div>
-          <div><dt>2025</dt><dd>ICLR, AISTATS, ICASSP, NeurIPS, ACM Multimedia, ICCV, ICML, CVPR, ICME</dd></div>
-          <div><dt>2024</dt><dd>ICLR, NeurIPS</dd></div>
-          <div><dt>2023</dt><dd>ICME</dd></div>
-        </dl>
-      </div>
-      <div><h3>Journal reviewing</h3><p>IEEE Transactions on Image Processing, IEEE Transactions on Circuits and Systems for Video Technology, and Transactions on Machine Learning Research.</p></div>
-    </div>
-  </section>
+<h2 id="cv-honors">Selected honors</h2>
+<ul>
+  <li>ICML Gold Reviewer Award, 2026</li>
+  <li>President’s Award, Chinese Academy of Sciences, 2025</li>
+  <li>National Scholarship for Doctoral Students, 2025</li>
+  <li>NeurIPS Top Reviewer Award, 2024</li>
+  <li>Outstanding Student, University of Chinese Academy of Sciences, 2021–2022</li>
+</ul>
 
-  <section class="cv-section" aria-labelledby="cv-teaching">
-    <h2 id="cv-teaching">Teaching</h2>
-    <div class="cv-entry">
-      <div><h3>Cross-modal Intelligent Computing and Its Applications</h3><p>Graduate teaching assistant, University of Chinese Academy of Sciences</p></div>
-      <p class="cv-date">2024 – present</p>
-    </div>
-  </section>
+<h2 id="cv-service">Academic service</h2>
+<p><strong>Conference reviewing</strong></p>
+<ul>
+  <li>2026 · CVPR, ICML, ECCV, ACM Multimedia, NeurIPS</li>
+  <li>2025 · ICLR, AISTATS, ICASSP, NeurIPS, ACM Multimedia, ICCV, ICML, CVPR, ICME</li>
+  <li>2024 · ICLR, NeurIPS</li>
+  <li>2023 · ICME</li>
+</ul>
+<p><strong>Journal reviewing</strong><br>IEEE Transactions on Image Processing, IEEE Transactions on Circuits and Systems for Video Technology, and Transactions on Machine Learning Research.</p>
 
-  <section class="cv-section" aria-labelledby="cv-patents">
-    <h2 id="cv-patents">Patent applications</h2>
-    <div class="cv-rows">
-      <div><h3>A Visual-Language Alignment Method and System Based on Cross-Modal Structural Consistency and Pre-training</h3><p>Chinese invention patent application CN202311326846.X</p></div>
-      <div><h3>Granularity-Aligned Cross-Modal Sponsored Search Method and System</h3><p>Chinese invention patent application CN202311151092.9</p></div>
-    </div>
-  </section>
-</article>
+<h2 id="cv-teaching">Teaching</h2>
+<p>Graduate teaching assistant for <em>Cross-modal Intelligent Computing and Its Applications</em>, University of Chinese Academy of Sciences, 2024–present.</p>
+
+<h2 id="cv-patents">Patent applications</h2>
+<ul>
+  <li>A Visual-Language Alignment Method and System Based on Cross-Modal Structural Consistency and Pre-training. Chinese invention patent application CN202311326846.X.</li>
+  <li>Granularity-Aligned Cross-Modal Sponsored Search Method and System. Chinese invention patent application CN202311151092.9.</li>
+</ul>
